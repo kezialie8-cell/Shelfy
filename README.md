@@ -57,4 +57,4 @@ Rancangan antarmuka aplikasi dibuat menggunakan *Figma/Draw.io*. Berikut adalah 
 ![Hasil Program](HasilTambah.png)
 ![Hasil Program](HasilHapus.png)
 ![Hasil Program](HasilPinjam.png)
-![Hasil Program](HasilBalikin.png)
+![Hasil Program](HasilMengajukan.png)
