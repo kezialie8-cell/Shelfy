@@ -37,7 +37,7 @@ Rancangan antarmuka aplikasi dibuat menggunakan *Figma/Draw.io*. Berikut adalah 
 4. **Halaman Mencari**
     ![Mockup Menu](Mencari.png)
 5.  **Halaman Tambah Buku (Admin)**
-    ![Mockup Tambah Buku](Paneladmin.png)
+    ![Mockup Tambah Buku](Tambah.png)
 6. **Halaman Hapus**
     ![Mockup Menu](Hapus.png)    
 7.  **Draft**
@@ -45,7 +45,7 @@ Rancangan antarmuka aplikasi dibuat menggunakan *Figma/Draw.io*. Berikut adalah 
 8.  **Halaman Ajukan Buku (Pengguna)**
     ![Mockup Ajukan Buku](Pengajuan.png)
 9. **Halaman Status dan Pinjam buku**
-    ![Mockup Menu](Menu.png)
+    ![Mockup Menu](StatusBuku.png)
 10. **Halaman Balikin Buku**
-    ![Mockup Menu](Menu.png)
+    ![Mockup Menu](Membalikan.png)
 ---
