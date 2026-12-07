@@ -29,11 +29,11 @@ Berikut adalah gambaran interaksi antara Aktor (Admin & Pengguna) dengan sistem 
 Rancangan antarmuka aplikasi dibuat menggunakan *Figma/Draw.io*. Berikut adalah beberapa layar utama aplikasi:
 
 1.  **Halaman Login**
-    ![Mockup Login](assets/login.png)
-2.  **Halaman Utama / Koleksi Buku (Admin)**
-    ![Mockup Admin Dashboard](Shelfy.png.com)
+    ![Mockup Login](Shelfy(2).png)
+2.  **Halaman Utama**
+    ![Mockup Menu](Shelfy.png)
 3.  **Halaman Tambah Buku (Admin)**
-    ![Mockup Tambah Buku](assets/admin-tambah-buku.png)
+    ![Mockup Tambah Buku](Shelfy(8).png)
 4.  **Halaman Persetujuan Pengajuan Buku (Admin)**
     ![Mockup Pengajuan](assets/admin-pengajuan.png)
 5.  **Halaman Ajukan Buku (Pengguna)**
