@@ -49,3 +49,12 @@ Rancangan antarmuka aplikasi dibuat menggunakan *Figma/Draw.io*. Berikut adalah 
 10. **Halaman Balikin Buku**
     ![Mockup Menu](Membalikan.png)
 ---
+
+## Hasil Program
+![Hasil Program](HasilLogin.png)
+![Hasil Program](HasilDataBuku.png)
+![Hasil Program](HasilMencari.png)
+![Hasil Program](HasilTambah.png)
+![Hasil Program](HasilHapus.png)
+![Hasil Program](HasilPinjam.png)
+![Hasil Program](HasilBalikin.png)
