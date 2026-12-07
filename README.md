@@ -20,7 +20,7 @@ Aplikasi ini memiliki **2 (dua) aktor** utama:
 
 Berikut adalah gambaran interaksi antara Aktor (Admin & Pengguna) dengan sistem aplikasi Shelfy.
 
-![Use Case Diagram](assets/usecase.png)
+![Use Case Diagram](UseCase.png)
 
 
 ---
@@ -29,18 +29,20 @@ Berikut adalah gambaran interaksi antara Aktor (Admin & Pengguna) dengan sistem 
 Rancangan antarmuka aplikasi dibuat menggunakan *Figma/Draw.io*. Berikut adalah beberapa layar utama aplikasi:
 
 1.  **Halaman Login**
-    ![Mockup Login](Shelfy(2).png)
-2.  **Halaman Utama**
-    ![Mockup Menu](Shelfy.png)
-3.  **Halaman Tambah Buku (Admin)**
-    ![Mockup Tambah Buku](Shelfy(8).png)
-4.  **Halaman Persetujuan Pengajuan Buku (Admin)**
-    ![Mockup Pengajuan](assets/admin-pengajuan.png)
-5.  **Halaman Ajukan Buku (Pengguna)**
-    ![Mockup Ajukan Buku](assets/user-ajukan-buku.png)
-6.  **Halaman Detail & Peminjaman Buku (Pengguna)**
-    ![Mockup Pinjam Buku](assets/user-pinjam.png)
-7.  **Halaman Hapus Buku (Admin)**
-    ![Mockup Hapus Buku](assets/admin-hapus.png)
+    ![Mockup Login](Login.png)
+2.  **Halaman Daftar**
+    ![Mockup Daftar](Daftar.png)
+3.  **Halaman Utama**
+    ![Mockup Menu](Menu.png)
+4.  **Halaman Tambah Buku (Admin)**
+    ![Mockup Tambah Buku](Menamabah.png)
+5.  **Halaman Persetujuan Pengajuan Buku (Admin)**
+    ![Mockup Pengajuan](Pn.png)
+6.  **Halaman Ajukan Buku (Pengguna)**
+    ![Mockup Ajukan Buku](Pengajuan.png)
+7.  **Halaman Detail & Peminjaman Buku (Pengguna)**
+    ![Mockup Pinjam Buku](Meminjam.png)
+8.  **Halaman Hapus Buku (Admin)**
+    ![Mockup Hapus Buku](Hapus.png)
 
 ---
