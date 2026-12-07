@@ -31,7 +31,7 @@ Rancangan antarmuka aplikasi dibuat menggunakan *Figma/Draw.io*. Berikut adalah 
 1.  **Halaman Login**
     ![Mockup Login](assets/login.png)
 2.  **Halaman Utama / Koleksi Buku (Admin)**
-    ![Mockup Admin Dashboard](assets/admin-koleksi.png)
+    ![Mockup Admin Dashboard](Shelfy.png.com)
 3.  **Halaman Tambah Buku (Admin)**
     ![Mockup Tambah Buku](assets/admin-tambah-buku.png)
 4.  **Halaman Persetujuan Pengajuan Buku (Admin)**
